@@ -1,3 +1,12 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "sections": {
     "slideshow": {
@@ -7,14 +16,14 @@
           "type": "image",
           "disabled": true,
           "settings": {
-            "image": "shopify:\/\/shop_images\/Banner_Launch_cef0890a-b294-4a4e-9879-7a14365b4342.jpg",
-            "mobile_image": "shopify:\/\/shop_images\/BannerLaunch_Mobile_c4489ca5-b68a-417f-bc3d-bd47d71fb0fd.jpg",
+            "image": "shopify://shop_images/Banner_Launch_cef0890a-b294-4a4e-9879-7a14365b4342.jpg",
+            "mobile_image": "shopify://shop_images/BannerLaunch_Mobile_c4489ca5-b68a-417f-bc3d-bd47d71fb0fd.jpg",
             "apply_overlay": false,
             "content_position": "bottomLeft",
             "subheading": "",
             "title": "",
             "button_1_text": "",
-            "button_1_link": "shopify:\/\/products\/hair-removal-spray",
+            "button_1_link": "shopify://products/hair-removal-spray",
             "button_2_text": "",
             "button_2_link": ""
           }
@@ -23,14 +32,14 @@
           "type": "image",
           "disabled": true,
           "settings": {
-            "image": "shopify:\/\/shop_images\/Desktop_Banner_1.png",
-            "mobile_image": "shopify:\/\/shop_images\/Mbanner.png",
+            "image": "shopify://shop_images/Desktop_Banner_1.png",
+            "mobile_image": "shopify://shop_images/Mbanner.png",
             "apply_overlay": false,
             "content_position": "bottomLeft",
             "subheading": "",
             "title": "",
             "button_1_text": "",
-            "button_1_link": "shopify:\/\/collections\/all-products",
+            "button_1_link": "shopify://collections/all-products",
             "button_2_text": "",
             "button_2_link": ""
           }
@@ -39,14 +48,14 @@
           "type": "image",
           "disabled": true,
           "settings": {
-            "image": "shopify:\/\/shop_images\/Desktop_Banner.webp",
-            "mobile_image": "shopify:\/\/shop_images\/Mobile_Banner.webp",
+            "image": "shopify://shop_images/Desktop_Banner.webp",
+            "mobile_image": "shopify://shop_images/Mobile_Banner.webp",
             "apply_overlay": false,
             "content_position": "bottomLeft",
             "subheading": "",
             "title": "",
             "button_1_text": "",
-            "button_1_link": "shopify:\/\/collections\/combos-kits",
+            "button_1_link": "shopify://collections/combos-kits",
             "button_2_text": "",
             "button_2_link": ""
           }
@@ -54,14 +63,14 @@
         "fdd03a74-70c5-4c74-8a66-9eabe9c2e852": {
           "type": "image",
           "settings": {
-            "image": "shopify:\/\/shop_images\/Range.webp",
-            "mobile_image": "shopify:\/\/shop_images\/Range_Mobile_2.webp",
+            "image": "shopify://shop_images/Range.webp",
+            "mobile_image": "shopify://shop_images/Range_Mobile_2.webp",
             "apply_overlay": false,
             "content_position": "bottomLeft",
             "subheading": "",
             "title": "",
             "button_1_text": "",
-            "button_1_link": "shopify:\/\/pages\/razors-for-men",
+            "button_1_link": "shopify://pages/razors-for-men-1",
             "button_2_text": "",
             "button_2_link": ""
           }
@@ -69,14 +78,14 @@
         "5a2a6b54-877a-4df6-924b-9481b74a7d6f": {
           "type": "image",
           "settings": {
-            "image": "shopify:\/\/shop_images\/SensiSmart_Banner_2.webp",
-            "mobile_image": "shopify:\/\/shop_images\/Sensi_Mobile_2.webp",
+            "image": "shopify://shop_images/SensiSmart_Banner_2.webp",
+            "mobile_image": "shopify://shop_images/Sensi_Mobile_2.webp",
             "apply_overlay": false,
             "content_position": "bottomLeft",
             "subheading": "",
             "title": "",
             "button_1_text": "",
-            "button_1_link": "shopify:\/\/products\/sensi-smart-3",
+            "button_1_link": "shopify://products/sensi-smart-3",
             "button_2_text": "",
             "button_2_link": ""
           }
@@ -84,14 +93,14 @@
         "32ffea8a-df40-4983-91f2-b49a91203d66": {
           "type": "image",
           "settings": {
-            "image": "shopify:\/\/shop_images\/SensiFlo6_3.webp",
-            "mobile_image": "shopify:\/\/shop_images\/Flo6_Mobile_3.webp",
+            "image": "shopify://shop_images/SensiFlo6_3.webp",
+            "mobile_image": "shopify://shop_images/Flo6_Mobile_3.webp",
             "apply_overlay": false,
             "content_position": "bottomLeft",
             "subheading": "",
             "title": "",
             "button_1_text": "",
-            "button_1_link": "shopify:\/\/products\/sensi-flo-6-razor",
+            "button_1_link": "shopify://products/sensi-flo-6-razor",
             "button_2_text": "",
             "button_2_link": ""
           }
@@ -99,14 +108,14 @@
         "e791ec55-e8d4-48b2-826b-f2567c828c26": {
           "type": "image",
           "settings": {
-            "image": "shopify:\/\/shop_images\/Trimmer_Desktop.webp",
-            "mobile_image": "shopify:\/\/shop_images\/HRS_Mobile.webp",
+            "image": "shopify://shop_images/Trimmer_Desktop.webp",
+            "mobile_image": "shopify://shop_images/HRS_Mobile.webp",
             "apply_overlay": false,
             "content_position": "bottomLeft",
             "subheading": "",
             "title": "",
             "button_1_text": "",
-            "button_1_link": "shopify:\/\/products\/hair-removal-spray",
+            "button_1_link": "shopify://products/hair-removal-spray",
             "button_2_text": "",
             "button_2_link": ""
           }
@@ -137,7 +146,7 @@
       "settings": {
         "subheading": "",
         "title": "",
-        "html": "<a class=\"button button_primary\" href=\"\/pages\/gifting\">Explore More<\/a>"
+        "html": "<a class=\"button button_primary\" href=\"/pages/gifting\">Explore More</a>"
       }
     },
     "ceb678ff-b04b-4548-8e64-b37aedaef435": {
@@ -157,7 +166,7 @@
         "template--15991129473178__ceb678ff-b04b-4548-8e64-b37aedaef435-167775817520d6c0bb-0"
       ],
       "settings": {
-        "bg": "linear-gradient(0deg, rgb(99 195 255 \/ 45%), rgba(255, 255, 255, 1) 100%)",
+        "bg": "linear-gradient(0deg, rgb(99 195 255 / 45%), rgba(255, 255, 255, 1) 100%)",
         "hcl": "#0d5ea8",
         "title": "Discover the latest and the greatest",
         "layout_mode": "grid",
@@ -185,7 +194,7 @@
         "featured-collection-0"
       ],
       "settings": {
-        "bg": "linear-gradient(180deg, rgb(99 195 255 \/ 45%), rgba(255, 255, 255, 1) 100%)",
+        "bg": "linear-gradient(180deg, rgb(99 195 255 / 45%), rgba(255, 255, 255, 1) 100%)",
         "hcl": "#0d5ea8",
         "title": "",
         "layout_mode": "grid",
@@ -249,17 +258,16 @@
           "type": "testimonial",
           "disabled": true,
           "settings": {
-            "imags": "shopify:\/\/shop_images\/Desktop_1_67f08705-ed39-4375-b251-8e1e88d40f1c.jpg",
-            "imags2": "shopify:\/\/shop_images\/Mobile_1_1_089794f4-971c-4e02-8e38-8d3e4cc4fa65.jpg",
-            "linkk": "https:\/\/bombayshavingcompany.com\/apps\/gbb\/builder\/1?page=addProductsPage1&currentFlow=byob"
+            "imags": "shopify://shop_images/Desktop_1_67f08705-ed39-4375-b251-8e1e88d40f1c.jpg",
+            "imags2": "shopify://shop_images/Mobile_1_1_089794f4-971c-4e02-8e38-8d3e4cc4fa65.jpg",
+            "linkk": "https://bombayshavingcompany.com/apps/gbb/builder/1?page=addProductsPage1&currentFlow=byob"
           }
         }
       },
       "block_order": [
         "28c2b6ab-9483-4346-a319-a95910f8df7a"
       ],
-      "settings": {
-      }
+      "settings": {}
     },
     "16512136406a04725e": {
       "type": "featured-collections",
@@ -279,7 +287,7 @@
       ],
       "disabled": true,
       "settings": {
-        "bg": "linear-gradient(180deg, rgb(99 195 255 \/ 45%), rgba(255, 255, 255, 1) 100%)",
+        "bg": "linear-gradient(180deg, rgb(99 195 255 / 45%), rgba(255, 255, 255, 1) 100%)",
         "hcl": "#0d5ea8",
         "title": "\" Explore Our Expert's Choice Collection for the Ultimate Shaving Experience!\"",
         "layout_mode": "grid",
@@ -292,39 +300,6 @@
     },
     "1683798231162768e4": {
       "type": "apps",
-      "blocks": {
-        "433e4be8-93c8-40e1-b429-8cf46d4617b1": {
-          "type": "shopify:\/\/apps\/bringin\/blocks\/slider-widget\/15f6568f-0b94-4782-b8fe-538d48d5158e",
-          "settings": {
-            "playlist_id": "50",
-            "checkout_enabled": "true",
-            "checkouttype": "gokwik",
-            "addtocart_enabled": "true",
-            "fontfamily": "helvetica_n4",
-            "fontsize": 10,
-            "addtocartprimarycolor": "#ffffff",
-            "addtocartsecondarycolor": "#000000",
-            "addtocarthovercolor": "#f3f3f3",
-            "addtocartborderradius": "5px",
-            "addtocartypadding": 6.5,
-            "addtocartxpadding": 6.5,
-            "checkoutprimarycolor": "#ffffff",
-            "checkoutsecondarycolor": "#000000",
-            "checkouthovercolor": "#f3f3f3",
-            "checkoutborderradius": "5px",
-            "checkoutypadding": 6.5,
-            "checkoutxpadding": 6.5,
-            "cartcountbadgeprimarycolor": "#ffffff",
-            "cartcountbadgesecondarycolor": "#000000",
-            "cartcountbadgefontsize": 10,
-            "cartcountbadgeypadding": 6.5,
-            "cartcountbadgexpadding": 6.5
-          }
-        }
-      },
-      "block_order": [
-        "433e4be8-93c8-40e1-b429-8cf46d4617b1"
-      ],
       "settings": {
         "include_margins": true,
         "evm_widgets": false
@@ -498,13 +473,13 @@
           "type": "collection",
           "settings": {
             "collection": "shave",
-            "image": "shopify:\/\/shop_images\/PSRS.jpg",
+            "image": "shopify://shop_images/PSRS.jpg",
             "image_alignment": "center center",
             "content_position": "bottomLeft",
             "subheading": "",
             "title": "Shave Care",
             "button_text": "Shop now",
-            "button_link": "shopify:\/\/pages\/shaving-products-for-men",
+            "button_link": "shopify://pages/shaving-products-for-men",
             "apply_overlay": true
           }
         },
@@ -512,13 +487,13 @@
           "type": "collection",
           "settings": {
             "collection": "mens-beardcare-products",
-            "image": "shopify:\/\/shop_images\/BeardCare_1.jpg",
+            "image": "shopify://shop_images/BeardCare_1.jpg",
             "image_alignment": "center center",
             "content_position": "bottomLeft",
             "subheading": "",
             "title": "Beard Care",
             "button_text": "Shop now",
-            "button_link": "shopify:\/\/pages\/beard-care-products-for-men",
+            "button_link": "shopify://pages/beard-care-products-for-men",
             "apply_overlay": true
           }
         },
@@ -526,13 +501,13 @@
           "type": "collection",
           "settings": {
             "collection": "hair-care-products",
-            "image": "shopify:\/\/shop_images\/HairCare_499c6fbf-f663-4da7-9fc3-d0158a4a7eb3.jpg",
+            "image": "shopify://shop_images/HairCare_499c6fbf-f663-4da7-9fc3-d0158a4a7eb3.jpg",
             "image_alignment": "center center",
             "content_position": "bottomLeft",
             "subheading": "",
             "title": "Hair Care",
             "button_text": "Shop now",
-            "button_link": "shopify:\/\/pages\/hair-care-products-for-men",
+            "button_link": "shopify://pages/hair-care-products-for-men",
             "apply_overlay": true
           }
         },
@@ -540,13 +515,13 @@
           "type": "collection",
           "settings": {
             "collection": "skin-care-products",
-            "image": "shopify:\/\/shop_images\/SkinCare_5e363e91-e0a9-4718-bc7f-79971b2e912a.jpg",
+            "image": "shopify://shop_images/SkinCare_5e363e91-e0a9-4718-bc7f-79971b2e912a.jpg",
             "image_alignment": "center center",
             "content_position": "bottomLeft",
             "subheading": "",
             "title": "Skin Care",
             "button_text": "Shop now",
-            "button_link": "shopify:\/\/pages\/skin-care-products-for-men",
+            "button_link": "shopify://pages/skin-care-products-for-men",
             "apply_overlay": true
           }
         },
@@ -554,13 +529,13 @@
           "type": "collection",
           "settings": {
             "collection": "bath-care",
-            "image": "shopify:\/\/shop_images\/BathCare.jpg",
+            "image": "shopify://shop_images/BathCare.jpg",
             "image_alignment": "center center",
             "content_position": "bottomLeft",
             "subheading": "",
             "title": "Bath Care",
             "button_text": "Shop now",
-            "button_link": "shopify:\/\/pages\/bath-care-products-for-men",
+            "button_link": "shopify://pages/bath-care-products-for-men",
             "apply_overlay": true
           }
         },
@@ -568,13 +543,13 @@
           "type": "collection",
           "settings": {
             "collection": "cred-rewards-march",
-            "image": "shopify:\/\/shop_images\/Perfume.jpg",
+            "image": "shopify://shop_images/Perfume.jpg",
             "image_alignment": "center center",
             "content_position": "bottomLeft",
             "subheading": "",
             "title": "Fragrances",
             "button_text": "Shop now",
-            "button_link": "shopify:\/\/pages\/buy-perfumes-fragrances-for-men",
+            "button_link": "shopify://pages/buy-perfumes-fragrances-for-men",
             "apply_overlay": true
           }
         }
@@ -599,7 +574,7 @@
     "cc7a68b2-cd27-457f-9d71-e01d3b62e45d": {
       "type": "custom-html-wthout-spacing",
       "settings": {
-        "html": "<h2 style=\"margin:20px 0;font-size:25px; text-transform:capitalize;letter-spacing:1px; font-weight:600 \">Grooming Zone<\/h2>"
+        "html": "<h2 style=\"margin:20px 0;font-size:25px; text-transform:capitalize;letter-spacing:1px; font-weight:600 \">Grooming Zone</h2>"
       }
     },
     "165121474616655051": {
@@ -608,22 +583,22 @@
         "16512147463b729988-2": {
           "type": "testimonial",
           "settings": {
-            "logo": "shopify:\/\/shop_images\/612FpL6kFbL_200x_437b6247-a4df-4057-b12e-bdf0e50f379f.webp",
-            "quote": "<p>This is a brilliant product. This product is rich with the goodness of onion which is proven to be beneficial for the hair follicles. This is perfectly suitable for people having patchy beards. After a few weeks of usage the change is visible. The product has a good fragrance. It also moisturises the beard and makes it soft. The product is also beneficial for people having beard ruffs and makes the beard strong. I recommend this product to all my friends who want a thicker and a strong beard with zero patches.<\/p>"
+            "logo": "shopify://shop_images/612FpL6kFbL_200x_437b6247-a4df-4057-b12e-bdf0e50f379f.webp",
+            "quote": "<p>This is a brilliant product. This product is rich with the goodness of onion which is proven to be beneficial for the hair follicles. This is perfectly suitable for people having patchy beards. After a few weeks of usage the change is visible. The product has a good fragrance. It also moisturises the beard and makes it soft. The product is also beneficial for people having beard ruffs and makes the beard strong. I recommend this product to all my friends who want a thicker and a strong beard with zero patches.</p>"
           }
         },
         "16512147463b729988-0": {
           "type": "testimonial",
           "settings": {
-            "logo": "shopify:\/\/shop_images\/610K0vxIrJL_200x_553f567b-0cf2-4ab1-8ffb-bec0b47c9ada.webp",
-            "quote": "<p>I have really sensitive skin and being a professional I have to shave daily which leads to sore skin, especially during summer when you tend to sweat a lot. But no more sore, painful chin as this after shave balm gives the ultimate soothing effect and its long lasting rehydration makes your day. Just take a dollop of balm and massage only the shaved area for a few seconds till it dries.<\/p>"
+            "logo": "shopify://shop_images/610K0vxIrJL_200x_553f567b-0cf2-4ab1-8ffb-bec0b47c9ada.webp",
+            "quote": "<p>I have really sensitive skin and being a professional I have to shave daily which leads to sore skin, especially during summer when you tend to sweat a lot. But no more sore, painful chin as this after shave balm gives the ultimate soothing effect and its long lasting rehydration makes your day. Just take a dollop of balm and massage only the shaved area for a few seconds till it dries.</p>"
           }
         },
         "16512147463b729988-1": {
           "type": "testimonial",
           "settings": {
-            "logo": "shopify:\/\/shop_images\/61Bd-kYB6gL._SL1600_200x_e5af0597-2fb5-4898-8002-99d74f45e6b8.webp",
-            "quote": "<p>The six pieces set is a good variety as far as the value of this product is concerned. I  use beard butter regularly and it's very useful and makes my beard very soft. Moreover, the different types of oils in the kit have a very good smell which makes my face even more attractive. For me, quantity is not the concern if the quality is good and this is really nice and with this amazing packaging I'll gift it to my brother as well.<\/p>"
+            "logo": "shopify://shop_images/61Bd-kYB6gL._SL1600_200x_e5af0597-2fb5-4898-8002-99d74f45e6b8.webp",
+            "quote": "<p>The six pieces set is a good variety as far as the value of this product is concerned. I  use beard butter regularly and it's very useful and makes my beard very soft. Moreover, the different types of oils in the kit have a very good smell which makes my face even more attractive. For me, quantity is not the concern if the quality is good and this is really nice and with this amazing packaging I'll gift it to my brother as well.</p>"
           }
         }
       },
@@ -653,8 +628,8 @@
         "d05ffd11-2259-4041-b24f-b72672060e2d": {
           "type": "testimonial",
           "settings": {
-            "imags": "shopify:\/\/shop_images\/WebsiteBanner_Desktop.webp",
-            "imags2": "shopify:\/\/shop_images\/WebsiteBanner_Mobile.webp",
+            "imags": "shopify://shop_images/WebsiteBanner_Desktop.webp",
+            "imags2": "shopify://shop_images/WebsiteBanner_Mobile.webp",
             "linkk": ""
           }
         }
@@ -662,8 +637,7 @@
       "block_order": [
         "d05ffd11-2259-4041-b24f-b72672060e2d"
       ],
-      "settings": {
-      }
+      "settings": {}
     },
     "007a788c-f1b2-4222-9642-acd527fba986": {
       "type": "single-banner",
@@ -671,38 +645,23 @@
         "ea169b49-edc3-4c48-906e-32902e3bab33": {
           "type": "testimonial",
           "settings": {
-            "imags": "shopify:\/\/shop_images\/App_Banner_Desktop.jpg",
-            "imags2": "shopify:\/\/shop_images\/App_Banner_Mobile.jpg",
-            "linkk": "https:\/\/onelink.to\/knm3j8"
+            "imags": "shopify://shop_images/App_Banner_Desktop.jpg",
+            "imags2": "shopify://shop_images/App_Banner_Mobile.jpg",
+            "linkk": "https://onelink.to/knm3j8"
           }
         }
       },
       "block_order": [
         "ea169b49-edc3-4c48-906e-32902e3bab33"
       ],
-      "settings": {
-      }
+      "settings": {}
     },
     "16534613392fca52ec": {
       "type": "usp",
-      "settings": {
-      }
+      "settings": {}
     },
     "165658871236433278": {
       "type": "apps",
-      "blocks": {
-        "9b2832ec-dd09-48ad-a36a-f404910272d5": {
-          "type": "shopify:\/\/apps\/instafeed-instagram-feed\/blocks\/app-block\/c447db20-095d-4a10-9725-b5977662c9d5",
-          "settings": {
-            "heading_size": 20,
-            "feed_width": 100,
-            "html_area": ""
-          }
-        }
-      },
-      "block_order": [
-        "9b2832ec-dd09-48ad-a36a-f404910272d5"
-      ],
       "settings": {
         "include_margins": false,
         "evm_widgets": false
@@ -715,7 +674,7 @@
           "type": "product",
           "settings": {
             "nudge_text": "RR X BSC Exclusive",
-            "nudge_url": "shopify:\/\/pages\/rajasthan-royals-exclusive-collection"
+            "nudge_url": "shopify://pages/rajasthan-royals-exclusive-collection"
           }
         }
       },
@@ -723,8 +682,7 @@
         "be42ad76-a127-435f-9b43-3a51b6db71c7"
       ],
       "disabled": true,
-      "settings": {
-      }
+      "settings": {}
     }
   },
   "order": [
